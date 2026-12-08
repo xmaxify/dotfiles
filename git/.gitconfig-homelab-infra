@@ -1,0 +1,4 @@
+# Included by ~/.gitconfig for clones of homelab-infra only.
+# Runs scripts/check.sh --staged before each commit and blocks pushes to main.
+[core]
+  hooksPath = .githooks

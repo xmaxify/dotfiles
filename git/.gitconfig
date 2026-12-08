@@ -26,5 +26,9 @@
 [push]
   autoSetupRemote = true
 
+# homelab-infra: enable the repo's own hooks (.githooks/) in every clone
+[includeIf "gitdir:**/homelab-infra/"]
+  path = ~/.gitconfig-homelab-infra
+
 [include]
   path = ~/.gitconfig-local

@@ -1,6 +1,8 @@
 tap "hashicorp/tap", trusted: true
 tap "macos-fuse-t/cask"
 tap "textfuel/tap"
+# Checks Ansible playbooks for practices and behaviour that could be improved
+brew "ansible-lint"
 # Securely store and access AWS credentials in development environments
 brew "aws-vault"
 # Official Amazon AWS command-line interface
@@ -13,6 +15,8 @@ brew "fd"
 brew "fzf"
 # GitHub command-line tool
 brew "gh"
+# Audit git repos for secrets
+brew "gitleaks"
 # Open-source GitLab command-line tool
 brew "glab"
 # Open source programming language to build simple/reliable/efficient software
@@ -33,6 +37,8 @@ brew "neovim"
 brew "node"
 # Open Fortinet client for PPP+TLS VPN tunnel services
 brew "openfortivpn", restart_service: :changed
+# Drop-in replacement for Terraform. Infrastructure as Code Tool
+brew "opentofu"
 # Terminal UI for Proxmox VE
 brew "pvetui"
 # Search tool like grep and The Silver Searcher
